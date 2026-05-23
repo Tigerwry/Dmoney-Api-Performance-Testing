@@ -65,9 +65,6 @@ If you want to open and execute this performance testing script (`dmoney.jmx`) o
 4. Click the **Green Play Button (▶️)** at the top toolbar to start the test execution!
 
 ### Step 3: Generating the HTML Report (Non-GUI Mode)
-If you wish to run the test via your command line and automatically compile the performance dashboard, open your terminal inside the project root directory and run:
-
-### Step 3: Generating the HTML Report (Non-GUI Mode)
 
 If you wish to run the test via your command line and automatically compile the performance dashboard, open your terminal inside the project root directory and run:
 
